@@ -249,7 +249,8 @@ export const portfolioConfig: PortfolioConfig = {
       {
         title: 'PartnerHub',
         description: 'Event management and sponsorship platform for campus organizations and communities.',
-        link: '',
+        link: 'https://partnerhub.vercel.app/',
+        githubUrl: 'https://github.com/LecyLecy/partnerhub/',
         category: 'Web Development',
         image: 'https://res.cloudinary.com/iaurmiih/image/upload/v1795169170/Pasted_2026-11-20_at_4.59.09_PM.jpg',
         fullDescription:
@@ -266,6 +267,7 @@ export const portfolioConfig: PortfolioConfig = {
         title: 'VolumeMate',
         description: 'AI-powered smart fertilizer procurement and demand forecasting platform.',
         link: '',
+        githubUrl: 'https://github.com/OlanIsm/TechnoScape-2026-Hackathon/',
         category: 'AI & Machine Learning',
         image: 'https://github.com/user-attachments/assets/101ce318-0590-4438-8e7c-d7566b0f95c3',
         fullDescription:
